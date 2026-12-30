@@ -21,7 +21,7 @@ This project is ideal for those looking to implement a robust automated testing 
 
 Clone the repository:
 ```bash
-git clone https://github.com/DolAndi/playwright-tests-api
+git clone https://github.com/toazzaandi/playwright-tests-api
 ```
 
 ```bash
